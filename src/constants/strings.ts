@@ -17,4 +17,5 @@ export const STRINGS = {
   invalidVoucher: 'Invalid voucher code',
   increase: 'Increase',
   decrease: 'Decrease',
+  loadError: 'Could not load the menu. Pull down to try again.',
 } as const;
