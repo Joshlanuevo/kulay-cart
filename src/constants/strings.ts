@@ -18,4 +18,5 @@ export const STRINGS = {
   increase: 'Increase',
   decrease: 'Decrease',
   loadError: 'Could not load the menu. Pull down to try again.',
+  emptyMenu: 'No items on the menu yet.',
 } as const;
